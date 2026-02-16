@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nombre": "Transportes R\u00e1pido",
+        "tipo": "Taxi",
+        "descripcion": "Servicio de taxi ejecutivo 24\/7",
+        "telefono": "+57 311 234 5678",
+        "email": "contacto@transportesrapido.com",
+        "tarifa": 5000,
+        "tipo_tarifa": "por km",
+        "ciudad": "Honda",
+        "destinos": [
+            "Terminal",
+            "Centro",
+            "Malec\u00f3n",
+            "Pe\u00f1alisa"
+        ],
+        "horario": "24 horas",
+        "disponible": true,
+        "imagen": "taxi_default.jpg",
+        "fecha_registro": "2026-02-15 19:58:51"
+    }
+]

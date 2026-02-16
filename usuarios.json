@@ -1,0 +1,64 @@
+{
+    "admin": {
+        "password": "admin123",
+        "nombre": "Administrador Principal",
+        "rol": "admin",
+        "email": "admin@almaviajera.com",
+        "fecha_registro": "2026-02-06 07:30:16"
+    },
+    "root": {
+        "password": "$2y$10$MWUtUgcmGQLwsj7R2jYz8OPOshTN3yzhFcxZKWu57UUE5Bf4VZypO",
+        "nombre": "Karen valentina",
+        "rol": "usuario",
+        "email": "karentatianavalencia399@gmail.com",
+        "fecha_registro": "2026-02-15 21:45:20",
+        "ultimo_acceso": "2026-02-15 20:43:58"
+    },
+    "santiago": {
+        "password": "123456",
+        "nombre": "santiago",
+        "rol": "usuario",
+        "email": "Perdomohasbleidy0@gmail.com",
+        "fecha_registro": "2026-02-15 18:28:13"
+    },
+    "santiago L": {
+        "password": "151825",
+        "nombre": "santiago",
+        "rol": "usuario",
+        "email": "karent_valencia@soy.sena.edu.co",
+        "fecha_registro": "2026-02-15 19:46:50",
+        "ultimo_acceso": null
+    },
+    "Jbarreto": {
+        "password": "Jbarreto.42",
+        "nombre": "Jose Enoc Barreto Bermudez",
+        "rol": "usuario",
+        "email": "gameguttoretn@gmail.com",
+        "fecha_registro": "2026-02-15 19:47:38",
+        "ultimo_acceso": "2026-02-16 08:03:07"
+    },
+    "Tatiana": {
+        "password": "$2y$10$evgH\/czjS2\/GdvPjLhlUiOpeUGhY6bygCaXOKv4lgelZv419qaPL2",
+        "nombre": "Karen Tatiana",
+        "rol": "usuario",
+        "email": "jdwajdjwajdawd@gmail.com",
+        "fecha_registro": "2026-02-15 19:53:20",
+        "ultimo_acceso": null
+    },
+    "dwadawdwa": {
+        "password": "$2y$10$jJ7ZuZsOargboPeh7pvN7uuYPEdLIrbwRGiLt1jaV36cMTj4Zq.pi",
+        "nombre": "dwadwadwa",
+        "rol": "usuario",
+        "email": "dwadwadadaw@gmail.com",
+        "fecha_registro": "2026-02-15 19:55:53",
+        "ultimo_acceso": null
+    },
+    "aleja": {
+        "password": "$2y$10$qLL01xEA7ufQUDNPutUtk.SY0k5UwPhqMPrijuNt2AaKFDe4AkRv2",
+        "nombre": "Alejandra",
+        "rol": "usuario",
+        "email": "dtyg@gmail.com",
+        "fecha_registro": "2026-02-16 08:02:14",
+        "ultimo_acceso": null
+    }
+}

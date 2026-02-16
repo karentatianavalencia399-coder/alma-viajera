@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "nombre": "angel",
+        "direccion": "calle 7a#10-03",
+        "ciudad": "1055890237",
+        "pais": "Colombia",
+        "telefono": "+573219432953",
+        "email": "karentatianavalencia399@gmail.com",
+        "categoria": 3,
+        "habitaciones": 10,
+        "descripcion": "",
+        "servicios": [
+            ""
+        ],
+        "imagen": "hotel_default.jpg",
+        "activo": true,
+        "fecha_registro": "2026-02-15 21:05:06"
+    }
+]

@@ -1,0 +1,410 @@
+[
+    {
+        "id": 1,
+        "usuario": "admin",
+        "accion": "Inicio de sesi\u00f3n",
+        "detalles": "Administrador inici\u00f3 sesi\u00f3n en el sistema",
+        "fecha": "2026-02-06 13:58:06",
+        "ip": "127.0.0.1"
+    },
+    {
+        "id": 2,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-06 13:58:31",
+        "ip": "::1"
+    },
+    {
+        "id": 3,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-06 13:59:25",
+        "ip": "::1"
+    },
+    {
+        "id": 4,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-06 14:04:07",
+        "ip": "::1"
+    },
+    {
+        "id": 5,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-06 14:06:07",
+        "ip": "::1"
+    },
+    {
+        "id": 6,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-06 14:17:26",
+        "ip": "::1"
+    },
+    {
+        "id": 7,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-06 14:22:18",
+        "ip": "::1"
+    },
+    {
+        "id": 8,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-06 14:37:19",
+        "ip": "::1"
+    },
+    {
+        "id": 9,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-06 15:17:41",
+        "ip": "::1"
+    },
+    {
+        "id": 10,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-06 15:34:39",
+        "ip": "::1"
+    },
+    {
+        "id": 11,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 13:01:15",
+        "ip": "::1"
+    },
+    {
+        "id": 12,
+        "usuario": "admin",
+        "accion": "Eliminar hotel",
+        "detalles": "Hotel eliminado: Hotel Ejemplo",
+        "fecha": "2026-02-15 13:23:23",
+        "ip": "::1"
+    },
+    {
+        "id": 13,
+        "usuario": "admin",
+        "accion": "Crear hotel",
+        "detalles": "Hotel creado: angel",
+        "fecha": "2026-02-15 13:23:40",
+        "ip": "::1"
+    },
+    {
+        "id": 14,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 13:23:44",
+        "ip": "::1"
+    },
+    {
+        "id": 15,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 13:34:55",
+        "ip": "::1"
+    },
+    {
+        "id": 16,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 13:49:19",
+        "ip": "::1"
+    },
+    {
+        "id": 17,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 14:43:13",
+        "ip": "::1"
+    },
+    {
+        "id": 18,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 15:37:29",
+        "ip": "::1"
+    },
+    {
+        "id": 19,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 16:31:38",
+        "ip": "::1"
+    },
+    {
+        "id": 20,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 19:58:58",
+        "ip": "::1"
+    },
+    {
+        "id": 21,
+        "usuario": "admin",
+        "accion": "Eliminar hotel",
+        "detalles": "Hotel eliminado: angel",
+        "fecha": "2026-02-15 19:59:17",
+        "ip": "::1"
+    },
+    {
+        "id": 22,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 19:59:20",
+        "ip": "::1"
+    },
+    {
+        "id": 23,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 20:00:36",
+        "ip": "::1"
+    },
+    {
+        "id": 24,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 21:04:02",
+        "ip": "::1"
+    },
+    {
+        "id": 25,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 21:04:53",
+        "ip": "::1"
+    },
+    {
+        "id": 26,
+        "usuario": "admin",
+        "accion": "Crear hotel",
+        "detalles": "Hotel creado: angel",
+        "fecha": "2026-02-15 21:05:06",
+        "ip": "::1"
+    },
+    {
+        "id": 27,
+        "usuario": "admin",
+        "accion": "Eliminar sitio",
+        "detalles": "Sitio eliminado: Malec\u00f3n Tur\u00edstico",
+        "fecha": "2026-02-15 21:05:13",
+        "ip": "::1"
+    },
+    {
+        "id": 28,
+        "usuario": "admin",
+        "accion": "Eliminar transporte",
+        "detalles": "Transporte eliminado: Agencia de Viajes Honda",
+        "fecha": "2026-02-15 21:05:19",
+        "ip": "::1"
+    },
+    {
+        "id": 29,
+        "usuario": "admin",
+        "accion": "Eliminar evento",
+        "detalles": "Evento eliminado: Feria Artesanal",
+        "fecha": "2026-02-15 21:05:25",
+        "ip": "::1"
+    },
+    {
+        "id": 30,
+        "usuario": "admin",
+        "accion": "Eliminar usuario",
+        "detalles": "Usuario eliminado: usuario1 (Juan P\u00e9rez)",
+        "fecha": "2026-02-15 21:05:37",
+        "ip": "::1"
+    },
+    {
+        "id": 31,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 21:05:54",
+        "ip": "::1"
+    },
+    {
+        "id": 32,
+        "usuario": "admin",
+        "accion": "Limpiar logs",
+        "detalles": "Logs con m\u00e1s de 30 d\u00edas eliminados",
+        "fecha": "2026-02-15 21:23:33",
+        "ip": "::1"
+    },
+    {
+        "id": 33,
+        "usuario": "admin",
+        "accion": "Limpiar logs",
+        "detalles": "Logs con m\u00e1s de 30 d\u00edas eliminados",
+        "fecha": "2026-02-15 21:23:36",
+        "ip": "::1"
+    },
+    {
+        "id": 34,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 21:25:11",
+        "ip": "::1"
+    },
+    {
+        "id": 35,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 21:37:08",
+        "ip": "::1"
+    },
+    {
+        "id": 36,
+        "usuario": "admin",
+        "accion": "Crear usuario",
+        "detalles": "Usuario creado: root (usuario)",
+        "fecha": "2026-02-15 21:45:20",
+        "ip": "::1"
+    },
+    {
+        "id": 37,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 21:45:23",
+        "ip": "::1"
+    },
+    {
+        "id": 38,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-15 22:33:00",
+        "ip": "::1"
+    },
+    {
+        "id": 39,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-16 00:25:16",
+        "ip": "::1"
+    },
+    {
+        "id": 40,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-16 00:46:45",
+        "ip": "::1"
+    },
+    {
+        "id": 41,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-16 00:49:13",
+        "ip": "::1"
+    },
+    {
+        "id": 42,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-16 01:54:45",
+        "ip": "::1"
+    },
+    {
+        "id": 43,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-16 02:46:14",
+        "ip": "::1"
+    },
+    {
+        "id": 44,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-16 02:47:07",
+        "ip": "::1"
+    },
+    {
+        "id": 45,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-16 11:09:31",
+        "ip": "::1"
+    },
+    {
+        "id": 46,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-16 11:12:12",
+        "ip": "::1"
+    },
+    {
+        "id": 47,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-16 13:50:14",
+        "ip": "::1"
+    },
+    {
+        "id": 48,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-16 13:58:57",
+        "ip": "::1"
+    },
+    {
+        "id": 49,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-16 13:59:29",
+        "ip": "::1"
+    },
+    {
+        "id": 50,
+        "usuario": "admin",
+        "accion": "Eliminar usuario",
+        "detalles": "Usuario eliminado: jana (bdaewdaknwd)",
+        "fecha": "2026-02-16 14:00:10",
+        "ip": "::1"
+    },
+    {
+        "id": 51,
+        "usuario": "admin",
+        "accion": "Cerrar sesi\u00f3n",
+        "detalles": "Administrador cerr\u00f3 sesi\u00f3n",
+        "fecha": "2026-02-16 14:00:53",
+        "ip": "::1"
+    }
+]

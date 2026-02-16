@@ -1,0 +1,33 @@
+[
+    {
+        "id": 1,
+        "nombre": "Festival del R\u00edo",
+        "descripcion": "Celebraci\u00f3n anual con m\u00fasica, baile y gastronom\u00eda a orillas del r\u00edo Magdalena",
+        "tipo": "Festival",
+        "fecha_inicio": "2024-06-15",
+        "fecha_fin": "2024-06-17",
+        "hora": "10:00 AM - 10:00 PM",
+        "lugar": "Malec\u00f3n Tur\u00edstico",
+        "direccion": "Ribera del R\u00edo Magdalena",
+        "ciudad": "Honda",
+        "precio_entrada": 15000,
+        "capacidad": 5000,
+        "organizador": "Alcald\u00eda de Honda",
+        "contacto": "+57 315 123 4567",
+        "artistas": [
+            "Grupo Vallenato",
+            "Orquesta Tropical",
+            "Artistas Locales"
+        ],
+        "actividades": [
+            "Conciertos",
+            "Gastronom\u00eda",
+            "Artesan\u00edas",
+            "Juegos tradicionales"
+        ],
+        "recomendado": true,
+        "activo": true,
+        "imagen": "festival_default.jpg",
+        "fecha_registro": "2026-02-15 19:58:51"
+    }
+]
