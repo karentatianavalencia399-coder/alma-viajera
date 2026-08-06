@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "nombre": "Pe\u00f1alisa",
+        "descripcion": "Balneario con piscinas, toboganes y \u00e1reas verdes para disfrutar en familia.",
+        "categoria": "Balneario",
+        "horario": "9:00 AM - 6:00 PM",
+        "precio_entrada": 15000,
+        "ubicacion": "V\u00eda al Balneario",
+        "actividades": [
+            "Nataci\u00f3n",
+            "Toboganes",
+            "Zonas de descanso",
+            "Restaurante"
+        ],
+        "calificacion": 4.7,
+        "imagen": "penalisa.jpg",
+        "recomendado": true,
+        "activo": true,
+        "fecha_registro": "2026-02-15 15:37:16"
+    }
+]

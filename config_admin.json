@@ -1,0 +1,10 @@
+{
+    "nombre_sistema": "Alma Viajera",
+    "email_contacto": "admin@almaviajera.com",
+    "telefono_contacto": "+57 123 456 7890",
+    "limite_usuarios": 100,
+    "mantenimiento": false,
+    "logo": "logo.png",
+    "color_principal": "#0d6efd",
+    "notificaciones_email": true
+}
