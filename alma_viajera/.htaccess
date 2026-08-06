@@ -1,0 +1,24 @@
+# Prevenir errores 500
+php_flag display_errors off
+php_value error_log logs/error.log
+
+# Proteger archivos sensibles
+<FilesMatch "\.(json|log|backup)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Redirigir errores
+ErrorDocument 404 /error.html
+ErrorDocument 500 /error.html
+
+# .htaccess
+<Files "tokens_recuperacion.json">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "email_log.txt">
+    Order Allow,Deny
+    Deny from all
+</Files>
